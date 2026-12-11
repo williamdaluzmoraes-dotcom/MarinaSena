@@ -221,3 +221,214 @@ section h2 {
         height: 200px;
     }
 }
+
+/* Menu da loja */
+.menu-loja {
+    background-color: #f7d5b4;
+    padding: 20px;
+    text-align: center;
+}
+
+.menu-loja h2 {
+    font-family: 'Bungee', sans-serif;
+    margin-top: 0;
+}
+
+.menu-loja nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu-loja nav a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-loja nav a:hover {
+    color: #c62828;
+}
+
+/* Botões de compra */
+.botao-compra {
+    display: inline-block;
+    background-color: #c62828;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.botao-compra:hover {
+    background-color: #8e0000;
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Ajustes para celular */
+@media (max-width: 700px) {
+    .menu-loja nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* ========================= */
+/* ESTILO DA PÁGINA CARRINHO */
+/* ========================= */
+
+body:has(#lista-carrinho) {
+    background-color: #fff1f1;
+}
+
+body:has(#lista-carrinho) main {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #f7d5b4;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+body:has(#lista-carrinho) h1 {
+    text-align: center;
+    color: #333;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+/* Produtos dentro do carrinho */
+
+#lista-carrinho {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.produto-carrinho {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: #fffafa;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.produto-carrinho img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.produto-carrinho h3 {
+    color: #333;
+    flex: 1;
+}
+
+.produto-carrinho p {
+    font-weight: bold;
+    color: #444;
+}
+
+/* Botão remover */
+
+.produto-carrinho button {
+    background-color: #c62828;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.produto-carrinho button:hover {
+    background-color: #8e0000;
+}
+
+/* Valor total */
+
+#valor-total {
+    text-align: right;
+    color: #c62828;
+    font-size: 28px;
+    margin-top: 35px;
+}
+
+/* Botão finalizar compra */
+
+body:has(#lista-carrinho) main > button {
+    display: block;
+    margin: 25px 0 20px auto;
+    background-color: #c62828;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+body:has(#lista-carrinho) main > button:hover {
+    background-color: #8e0000;
+}
+
+/* Link voltar */
+
+body:has(#lista-carrinho) main > p {
+    text-align: center;
+    margin-top: 30px;
+}
+
+body:has(#lista-carrinho) main > p a {
+    color: #333;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body:has(#lista-carrinho) main > p a:hover {
+    color: #c62828;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+
+    body:has(#lista-carrinho) main {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+
+    .produto-carrinho {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .produto-carrinho img {
+        width: 150px;
+        height: 150px;
+    }
+
+    #valor-total {
+        text-align: center;
+        font-size: 23px;
+    }
+
+    body:has(#lista-carrinho) main > button {
+        margin: 25px auto;
+    }
+}
